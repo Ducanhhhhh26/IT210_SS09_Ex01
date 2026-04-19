@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Mua sắm</title>
+</head>
+<body>
+    <h1>RikkeiMall - Danh sách sản phẩm</h1>
+    <hr>
+
+    <form action="add-to-cart" method="post">
+        <label for="productId">Mã sản phẩm:</label>
+        <input type="text" id="productId" name="productId" placeholder="Nhập mã SP (VD: SP01)" required>
+        <button type="submit">Thêm vào giỏ</button>
+    </form>
+
+    <br>
+    <a href="checkout">Xem giỏ hàng và Thanh toán</a>
+</body>
+</html>
